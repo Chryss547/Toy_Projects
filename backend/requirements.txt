@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+sqlmodel
+psycopg2-binary
+yfinance
+pandas
+numpy
+apscheduler
+httpx
+pytest
